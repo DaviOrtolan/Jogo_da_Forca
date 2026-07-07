@@ -26,6 +26,7 @@ public class ProjetoJogoDaForca {
 
         // Enquanto a palavraFoiDescoberta não for descoberta ou ainda houver tentativas restantes, o programa continuará
         while (!palavraFoiDescoberta && tentativas > 0) {
+            System.out.println();
             System.out.println("Palavra: " + letrasDescobertas);
             System.out.print("Chute uma letra: ");
             char chute = scanner.next().charAt(0);
